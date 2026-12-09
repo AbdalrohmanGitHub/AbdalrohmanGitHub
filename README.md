@@ -4,12 +4,12 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img src="./assets/hero-dark.svg" width="100%" alt="Abdal Yousef — JaevesAI" />
+      <img src="./assets/hero-dark.svg" width="100%" alt="Abdal Yousef — Full-Stack & AI Systems Engineer" />
     </picture>
   </a>
 </p>
 
-<!-- SLEEK ACTION DOCK (PROPERLY ALIGNED LOGO + MINIMAL LINKS) -->
+<!-- SLEEK ACTION DOCK -->
 <p align="center">
   <a href="https://jaeves.com">
     <img src="https://jaeves.com/hubfs/logos/jaeves-2025-logo.svg" height="24" align="absmiddle" alt="JaevesAI" />
@@ -27,59 +27,59 @@
 <br/>
 
 > [!NOTE]
-> **Building where deterministic systems meet autonomous AI.**
-> Most of my daily commits (`1,734+` in the last year across `85` repos) ship inside private production systems spanning **German tax & e-invoicing compliance**, **real-time mobile marketplaces**, and **LLM-assisted algorithmic execution**.
+> **Full-Stack & AI Systems Engineer — open to full-time engineering roles.**
+> I build production software end to end (`1,734+` contributions in the last year across `85` repositories), specializing in **AI-powered web & agent systems**, **German FinTech compliance engines**, and **cross-platform mobile marketplaces**.
 
 ---
 
-### Selected Systems
+### Selected Production Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>01 · TaxHacker DE <code>steuerpilot</code></h4>
+      <h4>01 · <a href="https://jaeves.com">JaevesAI</a> <code>flagship</code></h4>
       <p>
-        <kbd>Private</kbd> <kbd>TypeScript</kbd> <kbd>Multi-Tier AI</kbd> <kbd>MIT</kbd>
+        <kbd>Production</kbd> <kbd>AI Systems</kbd> <kbd>Full-Stack</kbd> <kbd>TypeScript / Python</kbd>
       </p>
       <p>
-        End-to-end German FinTech &amp; tax automation engine built for strict regulatory accuracy:
-        <b>Anlage EÜR</b>, <b>§ 11 EStG</b>, <b>§ 13b &amp; § 19 UStG</b>,
-        <b>ZUGFeRD / XRechnung (EN 16931)</b>, automated bank reconciliation, and tiered LLM verification.
+        Flagship AI platform and automation suite built end to end—covering product architecture,
+        multi-model LLM orchestration, web interfaces, API integrations, and production deployment.
+        <!-- Optional: replace the line above with your exact JaevesAI use-case & traction -->
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>02 · SyMarket24 <code>syFlutter</code> + <code>syBackend</code></h4>
+      <h4>02 · TaxHacker DE <code>steuerpilot</code></h4>
       <p>
-        <kbd>Private</kbd> <kbd>Dart / Flutter</kbd> <kbd>PHP</kbd> <kbd>Real-Time</kbd>
+        <kbd>Private</kbd> <kbd>TypeScript</kbd> <kbd>Multi-Tier AI</kbd> <kbd>FinTech</kbd>
       </p>
       <p>
-        Full-stack marketplace platform pairing a cross-platform <b>Flutter</b> client (live messaging,
-        social auth, real-time state) with a custom-extended <b>Flynax CMS v4.10.0</b> API, plugin
-        architecture, and third-party integrations.
+        German automated tax &amp; compliance engine built for strict regulatory accuracy:
+        <b>Anlage EÜR</b>, <b>§ 11 EStG</b>, <b>§ 13b &amp; § 19 UStG</b>,
+        <b>ZUGFeRD / XRechnung (EN 16931)</b>, automated bank reconciliation, and tiered AI document processing.
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>03 · <a href="https://github.com/AbdalrohmanGitHub/mt5-trade-split-manager">MT5 AI Trade Split Manager</a></h4>
+      <h4>03 · SyMarket24 <code>syFlutter</code> + <code>syBackend</code></h4>
       <p>
-        <kbd>Public</kbd> <kbd>MQL5</kbd> <kbd>REST API</kbd> <kbd>Claude AI</kbd>
+        <kbd>Private</kbd> <kbd>Dart / Flutter</kbd> <kbd>PHP</kbd> <kbd>Real-Time</kbd>
       </p>
       <p>
-        Agent-ready MetaTrader 5 Expert Advisor designed for Gold/Silver execution pipelines—featuring
-        automated <code>60/10/10/10</code> order splitting, dynamic trailing stops, and REST hooks for
-        Claude AI orchestration.
+        Full-stack marketplace platform pairing a cross-platform <b>Flutter</b> mobile client (live
+        messaging, social auth, real-time state) with a custom-extended <b>Flynax CMS v4.10.0</b> API,
+        plugin layer, and third-party integrations.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>04 · Autonomous Execution &amp; Dev Tooling</h4>
+      <h4>04 · Automation &amp; Developer Tooling</h4>
       <p>
         <kbd>Private</kbd> <kbd>Python</kbd> <kbd>JavaScript</kbd> <kbd>Agents</kbd>
       </p>
       <p>
-        Event-driven algorithmic trading infrastructure (<code>tradebot</code>) paired with custom
-        agentic IDE &amp; workflow extensions (<code>antigravity-customizations</code>) built to compress
-        idea-to-production cycles.
+        Event-driven Python automation pipelines (<code>tradebot</code>) alongside custom agentic IDE
+        workflows and extensions (<code>antigravity-customizations</code>) designed to accelerate
+        engineering velocity and code quality.
       </p>
     </td>
   </tr>
@@ -87,7 +87,7 @@
 
 ---
 
-### System Topology
+### Engineering Topology
 
 *Interactive architecture map — drag to pan or scroll to zoom.*
 
@@ -97,12 +97,14 @@ flowchart LR
     classDef domain fill:#111827,stroke:#818CF8,stroke-width:1.2px,color:#E2E8F0
     classDef runtime fill:#0B1221,stroke:#2DD4BF,stroke-width:1px,color:#CBD5E1
 
-    HUB(("⚡ JaevesAI<br/>Core Studio")):::core
+    ENG(("⚡ Abdal Yousef<br/>Full-Stack & AI")):::core
 
-    HUB --> FIN["🧾 TaxHacker DE<br/>EN 16931 · EÜR · Bank Sync"]:::domain
-    HUB --> MKT["📱 SyMarket24<br/>Flutter App + Custom API"]:::domain
-    HUB --> TRD["📈 Trading Stack<br/>Tradebot + MT5 Claude Bridge"]:::domain
+    ENG --> JAI["🧠 JaevesAI<br/>AI Platform · Orchestration · Web"]:::domain
+    ENG --> FIN["🧾 TaxHacker DE<br/>EN 16931 · EÜR · Bank Sync"]:::domain
+    ENG --> MKT["📱 SyMarket24<br/>Flutter App + Custom API"]:::domain
+    ENG --> AUT["⚙️ Automation & DevTools<br/>Python Pipelines · Agentic Workflows"]:::domain
 
-    FIN --> R1["TypeScript · Multi-Tier AI"]:::runtime
-    MKT --> R2["Dart/Flutter · PHP/Flynax"]:::runtime
-    TRD --> R3["Python · MQL5 · REST"]:::runtime
+    JAI --> R1["TypeScript · Python · LLMs"]:::runtime
+    FIN --> R2["TypeScript · Multi-Tier AI"]:::runtime
+    MKT --> R3["Dart / Flutter · PHP / Flynax"]:::runtime
+    AUT --> R4["Python · JavaScript · APIs"]:::runtime
