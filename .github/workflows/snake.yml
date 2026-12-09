@@ -1,0 +1,27 @@
+# jaeves.ai / profile-spec v2030.1
+entity: Abdal Yousef
+brand: JaevesAI
+github: [https://github.com/AbdalrohmanGitHub](https://github.com/AbdalrohmanGitHub)
+website: [https://jaeves.com](https://jaeves.com)
+contact:
+  email: abdalyousef@jaeves.com
+  linkedin: [https://www.linkedin.com/in/abdal-yousef/](https://www.linkedin.com/in/abdal-yousef/)
+  x: [https://x.com/abdal_alyousef](https://x.com/abdal_alyousef)
+
+signal:
+  annual_contributions: 1734+
+  repositories: 85
+  primary_visibility: mostly private production & client codebases
+
+specialties:
+  - Multi-tier AI systems & agentic automation
+  - German FinTech, accounting & e-invoicing engines (EN 16931 / ZUGFeRD)
+  - Full-stack real-time marketplaces (Flutter + backend APIs)
+  - Algorithmic trading bots & LLM-to-MT5 execution bridges
+
+collaboration:
+  status: open
+  interests:
+    - High-impact AI engineering & architecture
+    - Technical founding / co-building roles
+    - Strategic FinTech & AI consulting
