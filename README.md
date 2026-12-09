@@ -10,17 +10,17 @@
 
 <!-- CONTACT & SOCIAL BADGES -->
 <p align="center">
-  <a href="https://linkedin.com/in/your-linkedin">
+  <a href="https://www.linkedin.com/in/abdal-yousef/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://x.com/your-handle">
+  <a href="https://x.com/abdal_alyousef">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="mailto:your-email@domain.com">
+  <a href="mailto:abdalyousef@jaeves.com">
     <img src="https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://your-website.com">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://jaeves.com">
+    <img src="https://jaeves.com/hubfs/logos/jaeves-2025-logo.svg" alt="Portfolio" />
   </a>
 </p>
 
