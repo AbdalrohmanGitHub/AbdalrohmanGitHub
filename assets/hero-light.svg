@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Abdal Yousef — JaevesAI">
+  <defs>
+    <linearGradient id="bg-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+
+    <linearGradient id="border-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <linearGradient id="accent-text-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+
+    <radialGradient id="glow-right-l" cx="84%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid-l" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#2563EB" fill-opacity="0.18"/>
+    </pattern>
+
+    <clipPath id="card-clip-l">
+      <rect x="8" y="8" width="1184" height="304" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .scan { animation: scan 7s linear infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes scan {
+      0% { stroke-dashoffset: 1200; }
+      100% { stroke-dashoffset: -1200; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect x="8" y="8" width="1184" height="304" fill="url(#bg-grad-l)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#grid-l)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#glow-right-l)"/>
+    <line x1="8" y1="9" x2="1192" y2="9" stroke="url(#accent-text-l)" stroke-width="2" stroke-dasharray="180 1020" class="scan"/>
+  </g>
+
+  <rect x="8" y="8" width="1184" height="304" rx="22" fill="none" stroke="url(#border-grad-l)" stroke-width="1.25"/>
+
+  <g transform="translate(60, 48)">
+    <rect x="0" y="0" width="336" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4" fill="#10B981" class="pulse"/>
+    <text x="34" y="18" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#334155">JAEVES.AI  ·  SYSTEMS ONLINE</text>
+  </g>
+
+  <text x="60" y="142" class="sans" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#0F172A">Abdal Yousef</text>
+  <text x="415" y="142" class="mono" font-size="24" font-weight="600" fill="url(#accent-text-l)">/ JaevesAI</text>
+
+  <text x="60" y="184" class="sans" font-size="19" font-weight="400" fill="#475569">
+    Architecting Autonomous AI Agents, German FinTech Engines &amp; Real-Time Products
+  </text>
+
+  <g transform="translate(60, 226)">
+    <rect x="0" y="0" width="212" height="44" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="18" class="mono" font-size="10" letter-spacing="1.2" fill="#64748B">THROUGHPUT</text>
+    <text x="16" y="34" class="mono" font-size="13" font-weight="600" fill="#0F172A">1,734+ commits / yr</text>
+
+    <rect x="228" y="0" width="246" height="44" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="244" y="18" class="mono" font-size="10" letter-spacing="1.2" fill="#64748B">ACTIVE DOMAINS</text>
+    <text x="244" y="34" class="mono" font-size="13" font-weight="600" fill="#0F172A">AI · FinTech · Algo Trading</text>
+
+    <rect x="490" y="0" width="242" height="44" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="506" y="18" class="mono" font-size="10" letter-spacing="1.2" fill="#64748B">CORE RUNTIME</text>
+    <text x="506" y="34" class="mono" font-size="13" font-weight="600" fill="#1D4ED8">TS · Python · Dart · MQL5</text>
+  </g>
+
+  <g transform="translate(995, 160)">
+    <g>
+      <circle cx="0" cy="0" r="108" fill="none" stroke="#2563EB" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="5 9"/>
+      <circle cx="108" cy="0" r="4.5" fill="#2563EB"/>
+      <circle cx="-108" cy="0" r="3" fill="#6366F1"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#4F46E5" stroke-opacity="0.34" stroke-width="1.25" stroke-dasharray="32 18 8 18"/>
+      <circle cx="0" cy="-76" r="4" fill="#0D9488"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite"/>
+    </g>
+
+    <circle cx="0" cy="0" r="44" fill="#FFFFFF" stroke="url(#accent-text-l)" stroke-width="1.5"/>
+    <text x="0" y="6" text-anchor="middle" class="mono" font-size="17" font-weight="700" letter-spacing="1.5" fill="#0F172A">J·AI</text>
+
+    <text x="0" y="-120" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#64748B">AGENTS</text>
+    <text x="0" y="130" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#64748B">FINTECH</text>
+    <text x="-126" y="3" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748B">APPS</text>
+    <text x="126" y="3" text-anchor="start" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748B">MQL5</text>
+  </g>
+</svg>
